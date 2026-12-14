@@ -1,5 +1,5 @@
 venv/
 data/
 __pycache__/
-*.png
 *.parquet
+cpp_kinematics
